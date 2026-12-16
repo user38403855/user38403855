@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile.svg" alt="Simone — Roblox map creator and AI workflow builder" width="100%" />
+<img src="./assets/profile.svg" alt="XZ19 — Roblox map creator and AI workflow builder" width="100%" />
 
 <br/>
 
@@ -18,7 +18,7 @@
 
 ## About me
 
-I'm Simone, a Roblox map creator based in Italy. I enjoy building realistic environments, designing interfaces and learning 3D workflows with Blender. I'm currently working on AI Dev Team Studio, a workspace that brings Claude Code and Codex together for Roblox development.
+I'm XZ19, a Roblox map creator based in Italy. I enjoy building realistic environments, designing interfaces and learning 3D workflows with Blender. I'm currently working on AI Dev Team Studio, a workspace that brings Claude Code and Codex together for Roblox development.
 
 ## Featured project
 
