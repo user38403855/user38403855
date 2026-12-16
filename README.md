@@ -88,7 +88,13 @@ The Professional Edition is in preview. Public download statistics will reflect 
 
 ## Contribution snake
 
-The animated graph is generated from GitHub contribution activity by the [profile workflow](https://github.com/user38403855/user38403855/actions). 
+<div align="center">
+
+![Contribution snake](./assets/contribution-snake.svg)
+
+</div>
+
+The animation is generated daily from GitHub contribution activity by the [profile workflow](https://github.com/user38403855/user38403855/actions). It appears after the first successful run. 
 
 ## Achievements
 
