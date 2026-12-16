@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/xz19-neon-profile.svg" alt="XZ19 — Roblox map creator and AI workflow builder" width="100%" />
+<img src="./assets/xz19-neon-profile-v2.svg" alt="XZ19 — Roblox map creator and AI workflow builder" width="100%" />
 
 <br/>
 
