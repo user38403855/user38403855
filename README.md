@@ -1,74 +1,92 @@
 <div align="center">
 
-<img src="./assets/xz19-neon-profile-v3.svg" alt="XZ19 — Roblox map creator and AI workflow builder" width="100%" />
+<h1>XZ19</h1>
 
-<br/>
+**Roblox map creator · Software development · 3D environments**
 
-[![Roblox Studio](https://img.shields.io/badge/Roblox%20Studio-00A2FF?style=for-the-badge&logo=robloxstudio&logoColor=white)](https://create.roblox.com/)
-[![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)](https://www.blender.org/)
-[![Luau](https://img.shields.io/badge/Luau-00A2FF?style=for-the-badge&logo=lua&logoColor=white)](https://luau.org/)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+🇮🇹 Based in Italy &nbsp; · &nbsp; 🇺🇸 English (learning)
 
-[![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](https://claude.ai/)
-[![Codex](https://img.shields.io/badge/Codex-10A37F?style=for-the-badge&logo=openai&logoColor=white)](https://openai.com/codex/)
-[![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white)](https://obsidian.md/)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/)
+<table>
+<tr>
+<td align="center" width="25%"><a href="https://create.roblox.com/"><img src="./assets/brands/robloxstudio.svg" width="34" height="34" alt="Roblox Studio" /><br/><strong>Roblox Studio</strong></a></td>
+<td align="center" width="25%"><a href="https://www.blender.org/"><img src="./assets/brands/blender.svg" width="34" height="34" alt="Blender" /><br/><strong>Blender</strong></a></td>
+<td align="center" width="25%"><a href="https://claude.ai/code"><img src="./assets/brands/claude.svg" width="34" height="34" alt="Claude Code" /><br/><strong>Claude Code</strong></a></td>
+<td align="center" width="25%"><a href="https://openai.com/codex/"><img src="./assets/brands/codex.svg" width="34" height="34" alt="Codex" /><br/><strong>Codex</strong></a></td>
+</tr>
+</table>
 
-[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
-[![Windows](https://img.shields.io/badge/Windows-2563EB?style=for-the-badge&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
-
-![Developer motto](./assets/developer-motion.svg)
-
-![Profile views](https://komarev.com/ghpvc/?username=user38403855&label=Profile%20views&color=805ad5&style=flat-square)
+[![Profile views](https://komarev.com/ghpvc/?username=user38403855&label=Profile%20views&color=805ad5&style=flat-square)](https://github.com/user38403855)
 [![Followers](https://img.shields.io/github/followers/user38403855?label=Followers&style=flat-square&color=38bdf8)](https://github.com/user38403855?tab=followers)
 
 </div>
 
 ## About me
 
-I'm XZ19, a Roblox map creator based in Italy. I enjoy building realistic environments, designing interfaces and learning 3D workflows with Blender. I'm currently working on AI Dev Team Studio, a workspace that brings Claude Code and Codex together for Roblox development.
+I'm XZ19, a Roblox map creator based in Italy. I work on realistic game environments, UI design, 3D workflows and development tools. My main software project combines AI coding agents with Roblox Studio and Blender.
 
-## Featured project
+## Featured project — AI Dev Team Studio
 
-<a href="https://github.com/user38403855/AI-Dev-Team-Studio"><img src="./assets/ai-dev-team-cover.svg" alt="AI Dev Team Studio project cover" width="100%"/></a>
+**Private Windows application for Roblox creators** · Version 2.0 in development
 
-### [AI Dev Team Studio](https://github.com/user38403855/AI-Dev-Team-Studio)
+<img src="./assets/brands/windows.svg" width="22" height="22" alt="Windows 11" /> Windows 11 &nbsp; <img src="./assets/brands/tauri.svg" width="22" height="22" alt="Tauri" /> Tauri 2 &nbsp; <img src="./assets/brands/react.svg" width="22" height="22" alt="React" /> React &nbsp; <img src="./assets/brands/python.svg" width="22" height="22" alt="Python" /> Python engine
 
-A Windows workspace built primarily for creating Roblox maps, environments and experiences. The project is currently in preview.
+AI Dev Team Studio is an independent workspace that brings Claude Code and Codex together for building Roblox maps, scripting in Luau, managing 3D assets and organizing game development.
 
-<div align="center">
+### Current capabilities
 
-[![Build Windows release](https://github.com/user38403855/AI-Dev-Team-Studio/actions/workflows/windows-release.yml/badge.svg)](https://github.com/user38403855/AI-Dev-Team-Studio/actions)
-[![Stars](https://img.shields.io/github/stars/user38403855/AI-Dev-Team-Studio?style=flat-square&color=89b4fa)](https://github.com/user38403855/AI-Dev-Team-Studio/stargazers)
-[![Forks](https://img.shields.io/github/forks/user38403855/AI-Dev-Team-Studio?style=flat-square&color=b4a0f4)](https://github.com/user38403855/AI-Dev-Team-Studio/forks)
-[![Issues](https://img.shields.io/github/issues/user38403855/AI-Dev-Team-Studio?style=flat-square&color=6ad9c1)](https://github.com/user38403855/AI-Dev-Team-Studio/issues)
+| Area | Work in progress and implemented features |
+| --- | --- |
+| AI collaboration | Dual-agent workspace, shared project memory, agent status, usage and quota tracking, approval-based workflows |
+| Chat & skills | Per-message skill selection, skill packs, searchable catalog, attachments, task queue and agent configuration |
+| Roblox & Blender | MCP integration workflows, map and environment development, materials, lighting, scene tools and asset export |
+| Desktop experience | Liquid Glass-inspired interface, native Acrylic, profile and avatar, clearer presence indicators, navigation, appearance and animation settings |
+| Project safety | Local backups, file history, recovery, resource locks and protected project changes |
+| Tools & integrations | Obsidian, Discord Rich Presence, screen capture, text-to-speech, sounds, notification center and resource monitoring |
 
-</div>
+### Version history
 
-### Releases & downloads
+| Version | Status |
+| --- | --- |
+| **2.0.0-dev.12** | In development — simpler skills, per-message selection, clearer presence icons and workspace navigation |
+| **2.0.0-dev.11** | Private preview — profile and chat identity, live resource monitor, Windows icon and Acrylic reliability; automated Windows build and offline checks passed |
+| **2.0.0-dev.10** | Private preview — notification center, Windows notifications and usage alerts |
+| **1.1.8** | Previous Python/Qt release — compact updater, Italian localization, skills in chat and shared agent configuration |
 
-[![Latest public release](https://img.shields.io/github/v/release/user38403855/AI-Dev-Team-Studio?label=Latest%20release&style=for-the-badge&color=8b5cf6)](https://github.com/user38403855/AI-Dev-Team-Studio/releases)
-[![Release downloads](https://img.shields.io/github/downloads/user38403855/AI-Dev-Team-Studio/total?label=Downloads&style=for-the-badge&color=0891b2)](https://github.com/user38403855/AI-Dev-Team-Studio/releases)
+Version 2.0 uses a native Tauri 2/Rust shell and React/TypeScript frontend, with the original Python engine. Development previews are not stable releases; live agents, voice, integrations, updates and performance still need real Windows testing.
 
-The Professional Edition is in preview. Public download statistics will reflect published releases.
+The repository and installers are private. This project is not affiliated with Roblox, Blender, Anthropic or OpenAI.
 
 ## Roblox portfolio
 
 | Project | Focus |
 | --- | --- |
-| **Winter Italian Vibes** | Italian alpine environments, realistic lighting, materials and architecture |
+| **Winter Italian Vibes** | Realistic Italian alpine winter environments, cabins, interior design, lighting, terrain and materials |
 | **AI Dev Team Studio** | AI collaboration and development tooling for Roblox creators |
 
-*Project screenshots and public experience links will be added when available.*
+## Technologies & tools
 
-## Development roadmap
+<table>
+<tr>
+<td align="center" width="25%"><a href="https://www.typescriptlang.org/"><img src="./assets/brands/typescript.svg" width="34" height="34" alt="TypeScript" /><br/><strong>TypeScript</strong></a></td>
+<td align="center" width="25%"><a href="https://react.dev/"><img src="./assets/brands/react.svg" width="34" height="34" alt="React" /><br/><strong>React</strong></a></td>
+<td align="center" width="25%"><a href="https://www.rust-lang.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/brands/rust-dark.svg"><img src="./assets/brands/rust.svg" width="34" height="34" alt="Rust" /></picture><br/><strong>Rust</strong></a></td>
+<td align="center" width="25%"><a href="https://tauri.app/"><img src="./assets/brands/tauri.svg" width="34" height="34" alt="Tauri" /><br/><strong>Tauri</strong></a></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="https://www.python.org/"><img src="./assets/brands/python.svg" width="34" height="34" alt="Python" /><br/><strong>Python</strong></a></td>
+<td align="center" width="25%"><a href="https://www.qt.io/qt-for-python"><img src="./assets/brands/qt.svg" width="34" height="34" alt="Qt / PySide6" /><br/><strong>Qt / PySide6</strong></a></td>
+<td align="center" width="25%"><a href="https://luau.org/"><img src="./assets/brands/luau.svg" width="34" height="34" alt="Luau" /><br/><strong>Luau</strong></a></td>
+<td align="center" width="25%"><a href="https://vite.dev/"><img src="./assets/brands/vite.svg" width="34" height="34" alt="Vite" /><br/><strong>Vite</strong></a></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="https://git-scm.com/"><img src="./assets/brands/git.svg" width="34" height="34" alt="Git" /><br/><strong>Git</strong></a></td>
+<td align="center" width="25%"><a href="https://github.com/features/actions"><img src="./assets/brands/githubactions.svg" width="34" height="34" alt="GitHub Actions" /><br/><strong>GitHub Actions</strong></a></td>
+<td align="center" width="25%"><a href="https://obsidian.md/"><img src="./assets/brands/obsidian.svg" width="34" height="34" alt="Obsidian" /><br/><strong>Obsidian</strong></a></td>
+<td align="center" width="25%"><a href="https://discord.com/"><img src="./assets/brands/discord.svg" width="34" height="34" alt="Discord" /><br/><strong>Discord</strong></a></td>
+</tr>
+</table>
 
-- [x] Claude and Codex collaboration workspace
-- [x] Professional skill library and shared project memory
-- [ ] Validate the Windows installer and publish the first public release
-- [ ] Complete the Liquid Glass interface and advanced voice workflows
-- [ ] Improve Roblox Studio and Blender scene control and testing
+<sub>Brand artwork from existing open-source icon libraries: [logo sources](./assets/brands/SOURCES.md). All trademarks belong to their respective owners.</sub>
 
 ## GitHub activity
 
@@ -94,7 +112,7 @@ The Professional Edition is in preview. Public download statistics will reflect 
 
 </div>
 
-The animation is generated daily from GitHub contribution activity by the [profile workflow](https://github.com/user38403855/user38403855/actions). It appears after the first successful run. 
+Generated from GitHub contribution activity by the [profile workflow](https://github.com/user38403855/user38403855/actions).
 
 ## Achievements
 
@@ -102,7 +120,6 @@ The animation is generated daily from GitHub contribution activity by the [profi
 
 ## Connect
 
-[![GitHub profile](https://img.shields.io/badge/XZ19-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/user38403855)
-[![Project](https://img.shields.io/badge/AI%20Dev%20Team-Studio-6956C7?style=for-the-badge&logo=github)](https://github.com/user38403855/AI-Dev-Team-Studio)
+<a href="https://github.com/user38403855"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/brands/github-dark.svg"><img src="./assets/brands/github.svg" width="28" height="28" alt="GitHub" /></picture> &nbsp; <strong>XZ19 on GitHub</strong></a>
 
-<sub>Profile views are a third-party image counter, not unique visitors. GitHub cards rely on external providers and may temporarily be unavailable. The decorative skill meters in the banner are illustrative, not verified proficiency assessments. Repository badges and activity cards are dynamic and depend on their providers.</sub>
+<sub>Profile views are a third-party page-view counter, not unique visitors. Statistics and contribution cards use public GitHub data and may depend on external providers. Language percentages reflect repository code, not personal skill levels.</sub>
